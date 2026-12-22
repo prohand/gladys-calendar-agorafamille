@@ -10,6 +10,10 @@ Release.
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.0.5] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -57,7 +61,8 @@ Release.
 - CI (Prettier, ESLint, tests on Node 22 and 24, store checks, Docker build), UI-driven
   Release, multi-arch build, GitHub Releases and Dependabot.
 
-[Unreleased]: https://github.com/prohand/gladys-calendar-agorafamille/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-calendar-agorafamille/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/prohand/gladys-calendar-agorafamille/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/prohand/gladys-calendar-agorafamille/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-calendar-agorafamille/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/prohand/gladys-calendar-agorafamille/compare/v1.0.2...v1.0.3
